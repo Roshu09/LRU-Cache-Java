@@ -64,7 +64,7 @@ LRU Cache is used in:
 
 ## 👨‍💻 Author
 
-**[Your Name]**  
+**Roshan Kumar**  
 MCA Student | Data Structures & Algorithms Enthusiast
 
 ## 📄 License
