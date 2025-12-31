@@ -1,6 +1,6 @@
 # LRU Cache Implementation in Java
 
-A professional implementation of Least Recently Used (LRU) Cache using HashMap and Doubly Linked List.
+A professional implementation of Least Recently Used (LRU) Cache using HashMap and Doubly Linked List to understand core **Data Structures and Algorithms** concepts.
 
 ## 🎯 Features
 
